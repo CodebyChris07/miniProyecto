@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "scala",
+      "request": "launch",
+      "name": "Criptografia",
+      "mainClass": "Criptografia",
+      "buildTarget": "file:/C:/Users/ASUS/Desktop/carpeta%20programacion-2025/tercer%20ciclo-Programacion%20reac%20y%20fun/pfr-miniproyecto-criptografia/.scala-build/?id=pfr-miniproyecto-criptografia_d5c0a6989e",
+      "args": [],
+      "jvmOptions": [],
+      "env": {}
+    }
+  ]
+}
